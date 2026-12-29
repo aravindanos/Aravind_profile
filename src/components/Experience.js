@@ -22,7 +22,7 @@ const Experience = () => {
 
           <p>
             <b>Ideelit Software LLP</b> —{" "}
-            <b>October 2023 - June 2026</b>
+            <b>October 2023 - Present</b>
             <br />
             <br />
 
